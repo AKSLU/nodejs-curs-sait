@@ -1,0 +1,481 @@
+/* ========================
+   Общие настройки
+======================== */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f1f6; /* светлый, спокойный фон */
+  color: #2c2c2c;
+  line-height: 1.6;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* ========================
+   Header
+======================== */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 15px 30px;
+  background: #1f1f2e; /* темный фон */
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  backdrop-filter: blur(6px);
+}
+
+header a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+header a:hover {
+  background: linear-gradient(90deg, #ff6b6b, #f7d794);
+  color: #1f1f2e;
+}
+
+/* ========================
+   Main content
+======================== */
+main {
+  padding: 100px 40px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ========================
+   Кнопки
+======================== */
+button {
+  background: linear-gradient(135deg, #ff6b6b, #f7d794); /* яркий градиент */
+  color: #1f1f2e;
+  border: none;
+  padding: 12px 28px;
+  margin: 5px 0;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  background: linear-gradient(135deg, #f7d794, #ff6b6b);
+}
+
+/* ========================
+   Ссылки
+======================== */
+a {
+  color: #ff6b6b;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  color: #f7d794;
+  text-decoration: underline;
+}
+
+/* ========================
+   Iframe
+======================== */
+iframe {
+  margin-top: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+iframe:hover {
+  transform: scale(1.02);
+}
+
+/* ========================
+   Заголовки
+======================== */
+h2 {
+  color: #1f1f2e;
+  margin-bottom: 25px;
+  font-weight: 700;
+  position: relative;
+}
+
+h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(90deg, #ff6b6b, #f7d794);
+  margin-top: 6px;
+  border-radius: 2px;
+}
+
+/* ========================
+   Плавные переходы для всего
+======================== */
+* {
+  transition: all 0.3s ease;
+}
+
+
+/* Login.css */
+
+/* ========================
+   Фон страницы авторизации
+======================== */
+.login-page {
+  display: flex;
+  align-items: center;      /* вертикальное центрирование */
+  justify-content: center;  /* горизонтальное центрирование */
+  height: 100vh;            /* высота экрана */
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-size: 400% 400%; /* для плавного градиента */
+  animation: gradientMove 15s ease infinite;
+  transition: background 0.3s ease;
+}
+
+/* ========================
+   Анимация градиента
+======================== */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ========================
+   Форма авторизации
+======================== */
+.login-page form {
+  background: rgba(255, 255, 255, 0.9); /* легкий glassmorphism */
+  backdrop-filter: blur(10px);
+  padding: 40px 35px;
+  border-radius: 25px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 400px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-page form:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+}
+
+/* ========================
+   Заголовок
+======================== */
+.login-page h2 {
+  color: #1f1f2e;
+  margin-bottom: 30px;
+  font-size: 32px;
+  font-weight: 700;
+  text-align: center;
+  position: relative;
+}
+
+.login-page h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(90deg, #ff6b6b, #f7d794);
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
+
+/* ========================
+   Поля ввода
+======================== */
+.login-page input {
+  padding: 14px 16px;
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  background: #f0f0f0;
+}
+
+.login-page input:focus {
+  outline: none;
+  box-shadow: 0 0 15px rgba(255, 107, 107, 0.3);
+  background: #fff;
+}
+
+/* ========================
+   Кнопка
+======================== */
+.login-page button {
+  background: linear-gradient(135deg, #ff6b6b, #f7d794);
+  color: #1f1f2e;
+  border: none;
+  padding: 14px 0;
+  border-radius: 50px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+  margin-top: 5px;
+}
+
+.login-page button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+  background: linear-gradient(135deg, #f7d794, #ff6b6b);
+}
+
+/* ========================
+   Ошибки
+======================== */
+.login-page p {
+  color: #ff4d4f;
+  margin-top: 12px;
+  font-weight: 500;
+  text-align: center;
+}
+
+/* ========================
+   Адаптив
+======================== */
+@media (max-width: 500px) {
+  .login-page form {
+    padding: 30px 20px;
+  }
+  .login-page h2 {
+    font-size: 28px;
+  }
+}
+
+
+/* Profile.css */
+
+/* ========================
+   Общий фон страницы
+======================== */
+.profile-page {
+  min-height: 100vh;
+  padding: 80px 40px 40px; /* отступ сверху под шапку */
+  background: linear-gradient(135deg, #f0f1f6, #d9e2f0);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ========================
+   Заголовок и инфо пользователя
+======================== */
+.profile-header {
+  background: rgba(255,255,255,0.9);
+  backdrop-filter: blur(10px);
+  border-radius: 25px;
+  padding: 30px 40px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  width: 100%;
+  max-width: 800px;
+  margin-bottom: 40px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-header:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 25px 60px rgba(0,0,0,0.25);
+}
+
+.profile-header h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #1f1f2e;
+}
+
+.user-info p {
+  font-size: 18px;
+  margin: 5px 0;
+  color: #333;
+}
+
+/* ========================
+   Раздел курсов
+======================== */
+.courses-section {
+  width: 100%;
+  max-width: 900px;
+}
+
+.courses-section h3 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #1f1f2e;
+  text-align: center;
+}
+
+/* ========================
+   Список курсов
+======================== */
+.courses-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* ========================
+   Карточки курса
+======================== */
+.course-card {
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(8px);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+
+.course-card h4 {
+  margin: 0 0 10px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #ff6b6b;
+}
+
+.course-card p {
+  margin: 0;
+  font-size: 16px;
+  color: #333;
+}
+
+/* ========================
+   Адаптивность
+======================== */
+@media (max-width: 600px) {
+  .profile-header {
+    padding: 25px 20px;
+  }
+  .profile-header h2 {
+    font-size: 28px;
+  }
+  .courses-section h3 {
+    font-size: 24px;
+  }
+}
+
+
+
+/* Dashboard.css */
+.dashboard-page {
+  padding: 40px;
+  background: linear-gradient(135deg, #e0f7fa, #f3e5f5);
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 40px;
+}
+
+/* Glass card */
+.glass-card {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.15);
+}
+
+.profile-section input {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.profile-section button {
+  background-color: #4a90e2;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.profile-section button:hover {
+  background-color: #357ab8;
+}
+
+/* Курсы */
+.courses-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.course-card {
+  padding: 20px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.15);
+}
+
+.course-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 12px;
+  background-color: rgba(0,0,0,0.1);
+  border-radius: 6px;
+  margin: 10px 0;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: #4a90e2;
+  border-radius: 6px 0 0 6px;
+  transition: width 0.3s;
+}

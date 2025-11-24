@@ -1,0 +1,62 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "password": "admin",
+      "name": "Иван Иванов",
+      "position": "Менеджер",
+      "courses": []
+    },
+    {
+      "username": "anna",
+      "password": "password",
+      "name": "Анна Петрова",
+      "position": "Сварщик",
+      "courses": []
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "title": "Сварщик",
+      "lessons": [
+        {
+          "id": 1,
+          "title": "Урок 1"
+        },
+        {
+          "id": 2,
+          "title": "Урок 2"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Менеджер",
+      "lessons": [
+        {
+          "id": 1,
+          "title": "Урок 1"
+        },
+        {
+          "id": 2,
+          "title": "Урок 2"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Продавец",
+      "lessons": [
+        {
+          "id": 1,
+          "title": "Урок 1"
+        },
+        {
+          "id": 2,
+          "title": "Урок 2"
+        }
+      ]
+    }
+  ]
+}
